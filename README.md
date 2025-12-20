@@ -4,4 +4,6 @@ My name is Samuel and i am running this assignment again in a different terminal
 
 About Me 
 
+## Projects- Git Basics
+
 
